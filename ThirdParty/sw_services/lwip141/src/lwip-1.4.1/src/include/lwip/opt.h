@@ -706,7 +706,7 @@
  * LWIP_AUTOIP==1: Enable AUTOIP module.
  */
 #ifndef LWIP_AUTOIP
-#define LWIP_AUTOIP                     0
+#define LWIP_AUTOIP                     1
 #endif
 
 /**
@@ -714,7 +714,7 @@
  * the same interface at the same time.
  */
 #ifndef LWIP_DHCP_AUTOIP_COOP
-#define LWIP_DHCP_AUTOIP_COOP           0
+#define LWIP_DHCP_AUTOIP_COOP           1
 #endif
 
 /**
@@ -725,7 +725,7 @@
  * AutoIP.
  */
 #ifndef LWIP_DHCP_AUTOIP_COOP_TRIES
-#define LWIP_DHCP_AUTOIP_COOP_TRIES     9
+#define LWIP_DHCP_AUTOIP_COOP_TRIES     3
 #endif
 
 /*
