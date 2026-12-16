@@ -398,7 +398,7 @@ if(("${CMAKE_SYSTEM_NAME}" STREQUAL "FreeRTOS") AND
     set(LWIP_PROVIDE_ERRNO 1)
     set(DEFAULT_THREAD_PRIO ${lwip220_socket_mode_thread_prio})
     set(LWIP_SOCKET " ")
-    set(LWIP_COMPAT_SOCKETS " ")
+    set(LWIP_COMPAT_SOCKETS 0)
     set(LWIP_NETCONN " ")
     if(("${CMAKE_SYSTEM_PROCESSOR}" STREQUAL "cortexa72")
         OR ("${CMAKE_SYSTEM_PROCESSOR}" STREQUAL "cortexa53")

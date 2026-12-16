@@ -1,4 +1,4 @@
-﻿# Copyright (C) 2023 - 2026 Advanced Micro Devices, Inc.  All rights reserved.
+# Copyright (C) 2023 - 2026 Advanced Micro Devices, Inc.  All rights reserved.
 # SPDX-License-Identifier: MIT
 %YAML 1.2
 ---
@@ -10,7 +10,7 @@ maintainers:
 
 type: library
 
-version: 1.0
+version: 1.4
 
 description: |-
   lwip220 library lwIP (light weight IP) is an open source TCP/IP stack configured for AMD hard and soft Ethernet MACs.
